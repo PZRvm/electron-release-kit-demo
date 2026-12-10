@@ -1,0 +1,19 @@
+{
+  "name": "erk-demo",
+  "version": "1.0.0",
+  "description": "electron-release-kit demo app: unsigned macOS app with Sparkle + EdDSA auto-update",
+  "private": true,
+  "main": "src/main.js",
+  "author": "Zerui Pang",
+  "scripts": {
+    "build": "node scripts/noop-build.mjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron-release-kit": "^1.6.2"
+  },
+  "devDependencies": {
+    "electron": "45.3.0",
+    "electron-builder": "26.18.0"
+  }
+}

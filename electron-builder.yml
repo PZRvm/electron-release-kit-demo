@@ -1,0 +1,13 @@
+# Demo 应用的 electron-builder 配置：afterPack、安装包命名、dmg + zip 目标由 erk build 自动补全。
+appId: com.pzrvm.erk-demo
+productName: ERK Demo
+files: [src/**, index.html]
+# 无签名路线：ad-hoc 签名，不需要 Apple 开发者证书。更新包来源由 Sparkle 的 EdDSA 验签保障。
+mac:
+  identity: '-'
+  hardenedRuntime: false
+  notarize: false
+publish:
+  provider: github
+  owner: PZRvm
+  repo: electron-release-kit-demo
