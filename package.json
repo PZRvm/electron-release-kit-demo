@@ -1,6 +1,6 @@
 {
   "name": "erk-demo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "electron-release-kit demo app: unsigned macOS app with Sparkle + EdDSA auto-update",
   "private": true,
   "main": "src/main.js",
