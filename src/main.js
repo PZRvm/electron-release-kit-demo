@@ -26,10 +26,10 @@ app.whenReady().then(() => {
   Menu.setApplicationMenu(
     Menu.buildFromTemplate([
       {
-        label: '帮助',
+        label: 'Help',
         submenu: [
           {
-            label: '检查更新',
+            label: 'Check for Updates',
             click: () => sparkle.checkForUpdates(),
           },
         ],

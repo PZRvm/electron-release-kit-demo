@@ -1,6 +1,6 @@
 # electron-release-kit-demo
 
-[简体中文](./README.zh-CN.md)
+[Simplified Chinese](./README.zh-CN.md)
 
 Official demo application for [`electron-release-kit`](https://github.com/PZRvm/electron-release-kit). It is a minimal Electron app (~80 lines of code, no bundler) built to demonstrate one thing in 30 seconds: an unsigned macOS app (ad-hoc signed, without an Apple Developer certificate) can still auto-update through the official Sparkle framework with EdDSA signature verification.
 
@@ -16,7 +16,7 @@ Official demo application for [`electron-release-kit`](https://github.com/PZRvm/
 
 ## How It Works
 
-Merging a pull request into `main` triggers the reusable GitHub Actions workflow provided by `electron-release-kit` (pinned at `@v1.6.2`). The workflow builds `dmg` and `zip` packages for `mac-arm64` and `mac-x64` in parallel, generates the Sparkle appcast files, verifies each artifact, and publishes the release atomically. The caller workflow in this repository (`.github/workflows/release.yml`) is only a dozen lines.
+Merging a pull request into `main` triggers the reusable GitHub Actions workflow provided by `electron-release-kit` (pinned to a commit in the caller workflow). The workflow builds `dmg` and `zip` packages for `mac-arm64` and `mac-x64` in parallel, generates the Sparkle appcast files, verifies each artifact, and publishes the release atomically. The caller workflow in this repository (`.github/workflows/release.yml`) also runs a build and verification dry run on pushes to `codex/english-demo`. That run does not publish a release.
 
 Repository layout:
 
