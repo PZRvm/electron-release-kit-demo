@@ -15,7 +15,7 @@ jobs:
       github.event_name == 'push' ||
       (github.event.pull_request.merged == true &&
       github.event.pull_request.head.repo.full_name == github.repository)
-    uses: PZRvm/electron-release-kit/.github/workflows/release.yml@445c005bfe3c8014d4102c3f85734ed533c47513
+    uses: PZRvm/electron-release-kit/.github/workflows/release.yml@80499fc2d8a5f3693566c114ba7cbad4073a8702
     permissions:
       contents: write
     with:

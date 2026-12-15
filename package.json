@@ -10,7 +10,7 @@
     "start": "electron ."
   },
   "dependencies": {
-    "electron-release-kit": "^1.6.2"
+    "electron-release-kit": "https://codeload.github.com/PZRvm/electron-release-kit/tar.gz/80499fc2d8a5f3693566c114ba7cbad4073a8702"
   },
   "devDependencies": {
     "electron": "45.3.0",
